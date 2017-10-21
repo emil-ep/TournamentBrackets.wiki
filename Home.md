@@ -1,0 +1,1 @@
+This project displays a tournament bracket of football leagues. This is not done on canvas, this is purely written using a custom viewpager and fragments. Animations are included when swiping between bracket positions.
